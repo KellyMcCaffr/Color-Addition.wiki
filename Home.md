@@ -1,5 +1,5 @@
 **SCREENSHOTS:**
 
-<img width="416" alt="Screen Shot 2024-05-22 at 8 34 21 PM" src="https://github.com/KellyMcCaffr/Color-Addition/assets/29157886/8a23af79-13cc-47d0-b2a4-f2ba724181d0">
+<img width="418" alt="Screen Shot 2024-05-23 at 3 50 26 PM" src="https://github.com/KellyMcCaffr/Color-Addition/assets/29157886/0f6731ed-4668-44b6-8bcb-8069285d745f">
 
-<img width="418" alt="Screen Shot 2024-05-22 at 8 32 56 PM" src="https://github.com/KellyMcCaffr/Color-Addition/assets/29157886/dfd36767-d6cc-498f-a892-b0d3324633ab">
+<img width="419" alt="Screen Shot 2024-05-23 at 3 51 23 PM" src="https://github.com/KellyMcCaffr/Color-Addition/assets/29157886/bda44c5f-1761-43be-ad3e-ef6c2a776bef">
